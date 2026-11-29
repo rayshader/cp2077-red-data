@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- memory leaks
+
+### Changed
+- bump `simdjson` to 5.3.0 (was 5.0.5)
+
 ------------------------
 
 ## [0.11.0] - 2026-10-23

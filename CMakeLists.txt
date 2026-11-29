@@ -79,7 +79,7 @@ include(FetchContent)
 FetchContent_Declare(
         simdjson
         GIT_REPOSITORY  https://github.com/simdjson/simdjson.git
-        GIT_TAG         tags/v5.0.5
+        GIT_TAG         tags/v5.3.0
         GIT_SHALLOW     TRUE)
 FetchContent_MakeAvailable(simdjson)
 ##
