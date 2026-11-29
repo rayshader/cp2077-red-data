@@ -4,7 +4,7 @@
 [![Donate](https://img.shields.io/badge/donate-buy%20me%20a%20coffee-yellow)](https://www.buymeacoffee.com/lpfreelance)
 
 This plugin provides parsing/formatting for different data formats. It only 
-supports Json for now. It can be used with Redscript and CET.
+supports JSON for now. It can be used with Redscript and CET.
 
 # Getting started
 
@@ -144,23 +144,23 @@ FTLog(s"Pretty (tab): \(json.ToString("\t"))");
 > GetKeys() -> array&lt;String&gt;  
 > GetValues() -> array&lt;ref&lt;JsonVariant&gt;&gt;
 >
-> HasKey(key: String) -> Bool  
-> GetKey(key: String) -> ref&lt;JsonVariant&gt;  
+> HasKey(key: String) → Bool  
+> GetKey(key: String) → ref&lt;JsonVariant&gt;  
 > SetKey(key: String, value: ref&lt;JsonVariant&gt;) -> Void  
 > RemoveKey(key: String) -> Bool
 >
-> GetKeyBool(key: String) -> Bool  
-> GetKeyInt64(key: String) -> Int64  
-> GetKeyUint64(key: String) -> Uint64  
-> GetKeyDouble(key: String) -> Double  
-> GetKeyString(key: String) -> String
+> GetKeyBool(key: String) → Bool  
+> GetKeyInt64(key: String) → Int64  
+> GetKeyUint64(key: String) → Uint64  
+> GetKeyDouble(key: String) → Double  
+> GetKeyString(key: String) → String
 >
-> SetKeyNull(key: String) -> Void  
-> SetKeyBool(key: String, value: Bool) -> Void  
-> SetKeyInt64(key: String, value: Int64) -> Void  
-> SetKeyUint64(key: String, value: Uint64) -> Void  
-> SetKeyDouble(key: String, value: Double) -> Void  
-> SetKeyString(key: String, value: String) -> Void
+> SetKeyNull(key: String) → Void  
+> SetKeyBool(key: String, value: Bool) → Void  
+> SetKeyInt64(key: String, value: Int64) → Void  
+> SetKeyUint64(key: String, value: Uint64) → Void  
+> SetKeyDouble(key: String, value: Double) → Void  
+> SetKeyString(key: String, value: String) → Void
 > 
 > Clear() -> Void
 
@@ -231,19 +231,19 @@ let hasUnknown = obj.HasKey("unknown");
 > SetItemDouble(index: Uint32, value: Double) -> Void  
 > SetItemString(index: Uint32, value: String) -> Void
 > 
-> AddItemNull() -> Void  
-> AddItemBool(value: Bool) -> Void  
-> AddItemInt64(value: Int64) -> Void  
-> AddItemUint64(value: Uint64) -> Void  
-> AddItemDouble(value: Double) -> Void  
-> AddItemString(value: String) -> Void
+> AddItemNull() → Void  
+> AddItemBool(value: Bool) → Void  
+> AddItemInt64(value: Int64) → Void  
+> AddItemUint64(value: Uint64) → Void  
+> AddItemDouble(value: Double) → Void  
+> AddItemString(value: String) → Void
 > 
-> InsertItemNull(index: Uint32) -> Void  
-> InsertItemBool(index: Uint32, value: Bool) -> Void  
-> InsertItemInt64(index: Uint32, value: Int64) -> Void  
-> InsertItemUint64(index: Uint32, value: Uint64) -> Void  
-> InsertItemDouble(index: Uint32, value: Double) -> Void  
-> InsertItemString(index: Uint32, value: String) -> Void
+> InsertItemNull(index: Uint32) → Void  
+> InsertItemBool(index: Uint32, value: Bool) → Void  
+> InsertItemInt64(index: Uint32, value: Int64) → Void  
+> InsertItemUint64(index: Uint32, value: Uint64) → Void  
+> InsertItemDouble(index: Uint32, value: Double) → Void  
+> InsertItemString(index: Uint32, value: String) → Void
 > 
 > Clear() -> Void
 
@@ -270,7 +270,7 @@ let size: Uint32 = items.GetSize();
 > Note: arrays are iterated from 1 to N when using Lua. In this case, you must 
 > iterate from 0 to N - 1.
 
-### Json to DTO
+### JSON to DTO
 > FromJson(json: ref&lt;JsonObject&gt;, type: CName) -> ref&lt;IScriptable&gt;;
 
 You can create a class from JSON. It will match properties of the class with 
@@ -317,7 +317,7 @@ When property is:
 > Type of array can be any of the supported types above, but it does not 
 > support arrays within arrays.
 
-### DTO to Json
+### DTO to JSON
 > ToJson(object: ref&lt;IScriptable&gt;) -> ref&lt;JsonObject&gt;;
 
 You can create JSON data from a class. It will create a `JsonObject` based on 
@@ -355,10 +355,10 @@ This feature supports the following types:
 back to a `String`.
 
 > [!NOTE]  
-> Type of an array can be any of the supported types above, but it does not 
+> Type of array can be any of the supported types above, but it does not 
 > support arrays within arrays.
 
-### Create Json data
+### Create JSON data
 You can create JsonObject/JsonArray.
 
 ```swift
@@ -422,7 +422,5 @@ find an archive `RedData-X.Y.Z.zip` in the root directory, ready to release.
 [Redscript]: https://github.com/jac3km4/redscript
 [Cyber Engine Tweaks]: https://github.com/maximegmd/CyberEngineTweaks
 [latest archive]: https://github.com/rayshader/cp2077-red-data/releases/latest
-[Codeware]: https://github.com/psiberx/cp2077-codeware/wiki#lifecycle
-[examples/]: https://github.com/rayshader/cp2077-red-data/tree/master/examples
 [branch api]: https://github.com/rayshader/cp2077-red-data/tree/api
 [red-cli]: https://github.com/rayshader/cp2077-red-cli/releases/latest
