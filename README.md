@@ -1,5 +1,5 @@
 # Red Data
-![Cyberpunk 2077](https://img.shields.io/badge/Cyberpunk%202077-v2.5-blue)
+![Cyberpunk 2077](https://img.shields.io/badge/Cyberpunk%202077-v2.51-blue)
 ![GitHub License](https://img.shields.io/github/license/rayshader/cp2077-red-data)
 [![Donate](https://img.shields.io/badge/donate-buy%20me%20a%20coffee-yellow)](https://www.buymeacoffee.com/lpfreelance)
 
@@ -9,13 +9,13 @@ supports JSON for now. It can be used with Redscript and CET.
 # Getting started
 
 ## Compatibility
-- Cyberpunk 2077 v2.5
+- Cyberpunk 2077 v2.51
 - [Redscript] 0.5.32+
-- [Cyber Engine Tweaks] 1.38.0+
+- [Cyber Engine Tweaks] 1.39.0+
 
 ## Installation
 1. Install requirements:
-  - [RED4ext] v1.31.0+
+  - [RED4ext] v1.32.0+
 2. Extract the [latest archive] into the Cyberpunk 2077 directory.
 
 ## API wrapper
